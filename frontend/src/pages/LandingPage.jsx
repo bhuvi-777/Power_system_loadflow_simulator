@@ -58,10 +58,6 @@ export default function LandingPage() {
               <p className="mt-4 text-sm leading-6 text-slate-300">
                 Suitable for engineering labs, classroom demonstrations, and load flow method comparison exercises.
               </p>
-              <div className="mt-6 border-t border-slate-700 pt-4">
-                <p className="text-sm font-semibold text-cyan-300">Indhuja R D</p>
-                <p className="text-sm text-slate-400">Register No: 312824105009</p>
-              </div>
             </div>
           </div>
         </div>
