@@ -30,7 +30,6 @@ export default function TopBar({
         <div className="min-w-0">
           <h1 className="text-2xl font-bold text-white">Power System Load Flow Simulator</h1>
           <p className="text-sm text-slate-400">Interactive load flow analysis for engineering demonstrations.</p>
-          <p className="mt-2 text-xs leading-5 text-slate-500 lg:whitespace-nowrap">Project by Indhuja R D (Register No: 312824105009)</p>
         </div>
         <div className="flex flex-wrap gap-2 lg:shrink-0">
           <button className="btn-secondary" onClick={onUndo}>Undo</button>
